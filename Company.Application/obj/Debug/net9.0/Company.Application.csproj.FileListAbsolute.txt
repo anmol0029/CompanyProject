@@ -1,0 +1,17 @@
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/bin/Debug/net9.0/Company.Application.deps.json
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/bin/Debug/net9.0/Company.Application.runtimeconfig.json
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/bin/Debug/net9.0/Company.Application.dll
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/bin/Debug/net9.0/Company.Application.pdb
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/bin/Debug/net9.0/Company.Domain.dll
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/bin/Debug/net9.0/Company.Domain.pdb
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/Company.Application.csproj.AssemblyReference.cache
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/Company.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/Company.Application.AssemblyInfoInputs.cache
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/Company.Application.AssemblyInfo.cs
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/Company.Application.csproj.CoreCompileInputs.cache
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/Company..2E953A1E.Up2Date
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/Company.Application.dll
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/refint/Company.Application.dll
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/Company.Application.pdb
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/Company.Application.genruntimeconfig.cache
+/Users/anmol/RiderProjects/CompanyProject/Company.Application/obj/Debug/net9.0/ref/Company.Application.dll

@@ -1,0 +1,14 @@
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/bin/Debug/net9.0/Company.Domain.deps.json
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/bin/Debug/net9.0/Company.Domain.runtimeconfig.json
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/bin/Debug/net9.0/Company.Domain.dll
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/bin/Debug/net9.0/Company.Domain.pdb
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/Company.Domain.csproj.AssemblyReference.cache
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/Company.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/Company.Domain.AssemblyInfoInputs.cache
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/Company.Domain.AssemblyInfo.cs
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/Company.Domain.csproj.CoreCompileInputs.cache
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/Company.Domain.dll
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/refint/Company.Domain.dll
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/Company.Domain.pdb
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/Company.Domain.genruntimeconfig.cache
+/Users/anmol/RiderProjects/CompanyProject/Company.Domain/obj/Debug/net9.0/ref/Company.Domain.dll
